@@ -1,0 +1,4 @@
+kind,input,output,seed,duration
+tts,"Hello from the batch file.",tts-batch.wav,11,
+music,"upbeat happy background music",music-upbeat.wav,5,8
+sfx,"rain ambience",sfx-rain.wav,9,4

@@ -1,0 +1,9 @@
+{
+  "jobs": [
+    {"kind": "tts", "input": "Welcome to the local audio suite. Everything runs offline.", "output": "tts-welcome.wav", "seed": 42},
+    {"kind": "music", "input": "calm corporate background music, key of c, 96 bpm", "output": "music-calm-loop.wav", "duration": 20, "seed": 7},
+    {"kind": "sfx", "input": "soft whoosh transition", "output": "sfx-whoosh.wav", "seed": 3},
+    {"kind": "sfx", "input": "notification chime", "output": "sfx-chime.wav", "seed": 3},
+    {"kind": "sfx", "input": "success jingle", "output": "sfx-success.wav", "seed": 3}
+  ]
+}
